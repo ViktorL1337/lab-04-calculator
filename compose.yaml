@@ -1,0 +1,10 @@
+services:
+  calculator:
+    build: .
+    image: viktor-calculator:lab4
+    volumes:
+      - history:/data
+
+volumes:
+  history:
+    name: viktor-calculator-history
